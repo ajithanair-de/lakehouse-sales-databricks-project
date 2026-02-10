@@ -31,6 +31,9 @@ Gold Layer — Business Aggregated Layer
  2.Business-ready reporting datasets
  3.Optimized Delta storage
 
+**Architecture Diagram**
+<img width="950" height="550" alt="Architecture Diagram" src="https://github.com/user-attachments/assets/da786b0d-51d7-477c-9037-bad06abe4d31" />
+
 **Key Features Implemented**
 ✔ Medallion Architecture Implementation
 ✔ Incremental Data Load using Delta Lake
